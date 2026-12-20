@@ -29,54 +29,54 @@
 ### Языки программирования
 
 <p>
-  <img src="assets/tools/java.png" alt="Java" title="Java" width="88" height="88">
-  <img src="assets/tools/kotlin.png" alt="Kotlin" title="Kotlin" width="88" height="88">
-  <img src="assets/tools/python.png" alt="Python" title="Python" width="88" height="88">
-  <img src="assets/tools/rust.png" alt="Rust" title="Rust" width="88" height="88">
-  <img src="assets/tools/go.png" alt="Go" title="Go" width="88" height="88">
-  <img src="assets/tools/typescript.png" alt="TypeScript" title="TypeScript" width="88" height="88">
-  <img src="assets/tools/javascript.png" alt="JavaScript" title="JavaScript" width="88" height="88">
-  <img src="assets/tools/c.png" alt="C" title="C" width="88" height="88">
-  <img src="assets/tools/cplusplus.png" alt="C++" title="C++" width="88" height="88">
-  <img src="assets/tools/csharp.png" alt="C#" title="C#" width="88" height="88">
-  <img src="assets/tools/swift.png" alt="Swift" title="Swift" width="88" height="88">
-  <img src="assets/tools/dart.png" alt="Dart" title="Dart" width="88" height="88">
-  <img src="assets/tools/php.png" alt="PHP" title="PHP" width="88" height="88">
-  <img src="assets/tools/ruby.png" alt="Ruby" title="Ruby" width="88" height="88">
-  <img src="assets/tools/bash.png" alt="Bash" title="Bash" width="88" height="88">
-  <img src="assets/tools/powershell.png" alt="PowerShell" title="PowerShell" width="88" height="88">
+  <img src="assets/tools/java.png" alt="Java" title="Java" width="48" height="48">
+  <img src="assets/tools/kotlin.png" alt="Kotlin" title="Kotlin" width="48" height="48">
+  <img src="assets/tools/python.png" alt="Python" title="Python" width="48" height="48">
+  <img src="assets/tools/rust.png" alt="Rust" title="Rust" width="48" height="48">
+  <img src="assets/tools/go.png" alt="Go" title="Go" width="48" height="48">
+  <img src="assets/tools/typescript.png" alt="TypeScript" title="TypeScript" width="48" height="48">
+  <img src="assets/tools/javascript.png" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="assets/tools/c.png" alt="C" title="C" width="48" height="48">
+  <img src="assets/tools/cplusplus.png" alt="C++" title="C++" width="48" height="48">
+  <img src="assets/tools/csharp.png" alt="C#" title="C#" width="48" height="48">
+  <img src="assets/tools/swift.png" alt="Swift" title="Swift" width="48" height="48">
+  <img src="assets/tools/dart.png" alt="Dart" title="Dart" width="48" height="48">
+  <img src="assets/tools/php.png" alt="PHP" title="PHP" width="48" height="48">
+  <img src="assets/tools/ruby.png" alt="Ruby" title="Ruby" width="48" height="48">
+  <img src="assets/tools/bash.png" alt="Bash" title="Bash" width="48" height="48">
+  <img src="assets/tools/powershell.png" alt="PowerShell" title="PowerShell" width="48" height="48">
 </p>
 
 ### Нейросети и генеративные модели
 
 <p>
-  <img src="assets/tools/qwen.png" alt="Qwen" title="Qwen" width="88" height="88">
-  <img src="assets/tools/deepseek.png" alt="DeepSeek" title="DeepSeek" width="88" height="88">
-  <img src="assets/tools/gpt.png" alt="GPT" title="GPT" width="88" height="88">
-  <img src="assets/tools/claude.png" alt="Claude" title="Claude" width="88" height="88">
-  <img src="assets/tools/gemini.png" alt="Gemini" title="Gemini" width="88" height="88">
-  <img src="assets/tools/llama.png" alt="Llama" title="Llama" width="88" height="88">
-  <img src="assets/tools/gemma.png" alt="Gemma" title="Gemma" width="88" height="88">
-  <img src="assets/tools/mistral.png" alt="Mistral" title="Mistral" width="88" height="88">
-  <img src="assets/tools/kimi.png" alt="Kimi" title="Kimi" width="88" height="88">
-  <img src="assets/tools/glm.png" alt="GLM" title="GLM" width="88" height="88">
-  <img src="assets/tools/flux.png" alt="FLUX" title="FLUX" width="88" height="88">
-  <img src="assets/tools/stable-diffusion.png" alt="Stable Diffusion" title="Stable Diffusion" width="88" height="88">
+  <img src="assets/tools/qwen.png" alt="Qwen" title="Qwen" width="48" height="48">
+  <img src="assets/tools/deepseek.png" alt="DeepSeek" title="DeepSeek" width="48" height="48">
+  <img src="assets/tools/gpt.png" alt="GPT" title="GPT" width="48" height="48">
+  <img src="assets/tools/claude.png" alt="Claude" title="Claude" width="48" height="48">
+  <img src="assets/tools/gemini.png" alt="Gemini" title="Gemini" width="48" height="48">
+  <img src="assets/tools/llama.png" alt="Llama" title="Llama" width="48" height="48">
+  <img src="assets/tools/gemma.png" alt="Gemma" title="Gemma" width="48" height="48">
+  <img src="assets/tools/mistral.png" alt="Mistral" title="Mistral" width="48" height="48">
+  <img src="assets/tools/kimi.png" alt="Kimi" title="Kimi" width="48" height="48">
+  <img src="assets/tools/glm.png" alt="GLM" title="GLM" width="48" height="48">
+  <img src="assets/tools/flux.png" alt="FLUX" title="FLUX" width="48" height="48">
+  <img src="assets/tools/stable-diffusion.png" alt="Stable Diffusion" title="Stable Diffusion" width="48" height="48">
 </p>
 
 ### Локальный запуск и разработка
 
 <p>
-  <img src="assets/tools/hugging-face.png" alt="Hugging Face" title="Hugging Face" width="88" height="88">
-  <img src="assets/tools/llama-cpp.png" alt="llama.cpp" title="llama.cpp" width="88" height="88">
-  <img src="assets/tools/ollama.png" alt="Ollama" title="Ollama" width="88" height="88">
-  <img src="assets/tools/opencode.png" alt="OpenCode" title="OpenCode" width="88" height="88">
-  <img src="assets/tools/codex.png" alt="Codex" title="Codex" width="88" height="88">
-  <img src="assets/tools/pytorch.png" alt="PyTorch" title="PyTorch" width="88" height="88">
-  <img src="assets/tools/android.png" alt="Android" title="Android" width="88" height="88">
-  <img src="assets/tools/docker.png" alt="Docker" title="Docker" width="88" height="88">
-  <img src="assets/tools/git.png" alt="Git" title="Git" width="88" height="88">
-  <img src="assets/tools/spring.png" alt="Spring" title="Spring" width="88" height="88">
-  <img src="assets/tools/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="88" height="88">
-  <img src="assets/tools/postman.png" alt="Postman" title="Postman" width="88" height="88">
+  <img src="assets/tools/hugging-face.png" alt="Hugging Face" title="Hugging Face" width="48" height="48">
+  <img src="assets/tools/llama-cpp.png" alt="llama.cpp" title="llama.cpp" width="48" height="48">
+  <img src="assets/tools/ollama.png" alt="Ollama" title="Ollama" width="48" height="48">
+  <img src="assets/tools/opencode.png" alt="OpenCode" title="OpenCode" width="48" height="48">
+  <img src="assets/tools/codex.png" alt="Codex" title="Codex" width="48" height="48">
+  <img src="assets/tools/pytorch.png" alt="PyTorch" title="PyTorch" width="48" height="48">
+  <img src="assets/tools/android.png" alt="Android" title="Android" width="48" height="48">
+  <img src="assets/tools/docker.png" alt="Docker" title="Docker" width="48" height="48">
+  <img src="assets/tools/git.png" alt="Git" title="Git" width="48" height="48">
+  <img src="assets/tools/spring.png" alt="Spring" title="Spring" width="48" height="48">
+  <img src="assets/tools/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="48" height="48">
+  <img src="assets/tools/postman.png" alt="Postman" title="Postman" width="48" height="48">
 </p>
