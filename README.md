@@ -18,7 +18,7 @@
 
 Раньше занимался разработкой кастомных прошивок и recovery для Android.
 
-[Xiaomi Redmi 4X](https://github.com/silent27121984/LineageOS_device_xiaomi_santoni) · [Xiaomi Redmi 6 Pro](https://github.com/silent27121984/twrp_sakura) · [Honor 6C](https://github.com/silent27121984/honor_6c_twrp) · [Huawei Y7](https://github.com/silent27121984/Huawei_Y7_TWRP)
+[Xiaomi Redmi 4X](https://github.com/silent27121984/LineageOS_device_xiaomi_santoni) · [Xiaomi Redmi 6 Pro](https://github.com/silent27121984/twrp_sakura) · [Honor 6C](https://github.com/silent27121984/honor_6c_twrp) · [Huawei Y7](https://github.com/silent27121984/Huawei_Y7_TWRP) · [Realme 7 Pro (RMX2170)](https://github.com/silent27121984/android_device_realme_RMX2170L1)
 
 ## Дипломный проект
 
