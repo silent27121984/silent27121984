@@ -1,39 +1,19 @@
-## Привет! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
-**Меня зовут Сергей Быков, я начинающий Java-разработчик** <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-</p>
+# silent27
 
----
+**Разработка ПО · Нейросети · Android**
 
-- :fire: Занимаюсь программированием, закончил курс Java разработчик в Нетологии. 
+Работаю с любыми нейросетями и языками программирования, которые подходят для проекта.
 
-</p>
+[Личный сайт](https://silent27121984.github.io/) · [Telegram](https://t.me/silent27_team) · [Написать на почту](mailto:silent27@bk.ru)
 
----
+## Чем занимаюсь
 
-## Дипломный проект по курсу:
+- **Нейросети.** Подбираю модели под задачу, подключаю их к приложениям и настраиваю запуск на локальном железе.
+- **Разработка.** Пишу серверные приложения, инструменты автоматизации и утилиты. Выбираю язык и стек под проект.
+- **Android.** Работаю с деревьями устройств и сборками recovery. [LineageOS для Xiaomi Redmi 4X](https://github.com/silent27121984/LineageOS_device_xiaomi_santoni) · [TWRP для Xiaomi Redmi 6 Pro](https://github.com/silent27121984/twrp_sakura)
 
-#### Облачное хранилище файлов - [CloudServiceApplication](https://github.com/silent27121984/CloudServiceApplication )
+## Дипломный проект
 
-</p>
+Окончил курс Java-разработчика в Нетологии. Дипломный проект — облачное хранилище файлов на Java и Spring. [CloudServiceApplication](https://github.com/silent27121984/CloudServiceApplication)
 
----
-
-## Мои контакты:
-e-mail: silent27@bk.ru
-
-</p>
-
----
-
-### 🛠 &nbsp;Languages and Tools :
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg"  title="PostgreSQL" **alt="PostgreSQL" width="40" height="40"/>&nbsp; 
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman"  alt="Postman" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg"  title="Docker" **alt="Docker" width="40" height="40"/>&nbsp;
-
-</p>
-
----
+**Инструменты** · `Java` · `Spring` · `PostgreSQL` · `Docker` · `Git` · `Postman`
