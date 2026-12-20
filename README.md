@@ -1,19 +1,37 @@
-# silent27
+<p align="center">
+  <img src="assets/silent27-banner.png" alt="silent27" width="100%">
+</p>
 
-**Разработка ПО · Нейросети · Android**
+<p align="center"><strong>Разработка ПО и нейросети</strong></p>
 
-Работаю с любыми нейросетями и языками программирования, которые подходят для проекта.
+<p align="center">
+  <a href="https://silent27121984.github.io/">Личный сайт</a> ·
+  <a href="https://t.me/silent27_team">Telegram</a> ·
+  <a href="mailto:silent27@bk.ru">Почта</a>
+</p>
 
-[Личный сайт](https://silent27121984.github.io/) · [Telegram](https://t.me/silent27_team) · [Написать на почту](mailto:silent27@bk.ru)
+## Чем занимаюсь сейчас
 
-## Чем занимаюсь
+Работаю с любыми нейросетями и языками программирования, которые подходят для задачи. Интегрирую модели в приложения, настраиваю локальный запуск и пишу инструменты автоматизации.
 
-- **Нейросети.** Подбираю модели под задачу, подключаю их к приложениям и настраиваю запуск на локальном железе.
-- **Разработка.** Пишу серверные приложения, инструменты автоматизации и утилиты. Выбираю язык и стек под проект.
-- **Android.** Работаю с деревьями устройств и сборками recovery. [LineageOS для Xiaomi Redmi 4X](https://github.com/silent27121984/LineageOS_device_xiaomi_santoni) · [TWRP для Xiaomi Redmi 6 Pro](https://github.com/silent27121984/twrp_sakura)
+## Кастомные прошивки
+
+Раньше занимался разработкой кастомных прошивок и recovery для Android.
+
+[Xiaomi Redmi 4X](https://github.com/silent27121984/LineageOS_device_xiaomi_santoni) · [Xiaomi Redmi 6 Pro](https://github.com/silent27121984/twrp_sakura) · [Honor 6C](https://github.com/silent27121984/honor_6c_twrp) · [Huawei Y7](https://github.com/silent27121984/Huawei_Y7_TWRP)
 
 ## Дипломный проект
 
 Окончил курс Java-разработчика в Нетологии. Дипломный проект — облачное хранилище файлов на Java и Spring. [CloudServiceApplication](https://github.com/silent27121984/CloudServiceApplication)
 
-**Инструменты** · `Java` · `Spring` · `PostgreSQL` · `Docker` · `Git` · `Postman`
+## Инструменты
+
+<p>
+  <img src="assets/devicon/android.svg" alt="Android" title="Android" width="38" height="38">&nbsp;
+  <img src="assets/devicon/java.svg" alt="Java" title="Java" width="38" height="38">&nbsp;
+  <img src="assets/devicon/spring.svg" alt="Spring" title="Spring" width="38" height="38">&nbsp;
+  <img src="assets/devicon/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38">&nbsp;
+  <img src="assets/devicon/docker.svg" alt="Docker" title="Docker" width="38" height="38">&nbsp;
+  <img src="assets/devicon/git.svg" alt="Git" title="Git" width="38" height="38">&nbsp;
+  <img src="assets/devicon/postman.svg" alt="Postman" title="Postman" width="38" height="38">
+</p>
